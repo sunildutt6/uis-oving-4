@@ -1,0 +1,4 @@
+Betong,2400
+Stål,7850
+Tre,500
+Murstein,1800

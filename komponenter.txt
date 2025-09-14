@@ -1,0 +1,4 @@
+LED-lampe,12
+Vifte,45
+Lader,18
+PC,150
